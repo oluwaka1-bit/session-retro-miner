@@ -1,0 +1,8 @@
+# Run outputs quote real session material - never committed (spec section 10)
+reports/
+drafts/
+receipts/
+*.log
+__pycache__/
+*.pyc
+.DS_Store
